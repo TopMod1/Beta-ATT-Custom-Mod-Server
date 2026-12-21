@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <ModSide>Server</ModSide>
+    <GameDir>$(ServerGameDir)</GameDir>
+    <Version>2.4</Version>
+    <AssemblyName>ATTCustomMod.Server.v$(Version)</AssemblyName>
+  </PropertyGroup>
+</Project>
